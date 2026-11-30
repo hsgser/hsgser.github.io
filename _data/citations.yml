@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-18'
+  last_updated: '2026-11-30'
 papers:
   WIqAtrcAAAAJ:2osOgNQ5qMEC:
     citations: 17
@@ -22,20 +22,20 @@ papers:
     title: Data Selection for Fine-tuning Vision Language Models via Cross Modal Alignment Trajectories
     year: '2025'
   WIqAtrcAAAAJ:UeHWp8X0CEIC:
-    citations: 41
+    citations: 44
     title: On cross-layer alignment for model fusion of heterogeneous neural networks
     year: '2023'
   WIqAtrcAAAAJ:W7OEmFMy1HYC:
-    citations: 25
+    citations: 26
     title: Mini-batch Coresets for Memory-efficient Language Model Training on Data Mixtures
     year: '2024'
   WIqAtrcAAAAJ:YOwf2qJgpHMC:
-    citations: 54
+    citations: 55
     title: 'Beyond Semantic Entropy: Boosting LLM Uncertainty Quantification with Pairwise Semantic Similarity'
     year: '2025'
   WIqAtrcAAAAJ:iH-uZ7U-co4C:
     citations: 6
-    title: Do we need all the synthetic data? Targeted image augmentation via diffusion models
+    title: Do we need all the synthetic data? targeted image augmentation via diffusion models
     year: '2026'
   WIqAtrcAAAAJ:qjMakFHDy7sC:
     citations: 25
